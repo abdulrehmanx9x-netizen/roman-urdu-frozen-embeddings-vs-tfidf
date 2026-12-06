@@ -15,6 +15,8 @@ Can frozen embeddings from a multilingual encoder or a small LLM beat a plain TF
 
 ## Results (macro-F1)
 
+![Macro-F1 by model](results_chart.png)
+
 Full test set (4,024 reviews):
 
 | Model | Acc | Macro-F1 |
