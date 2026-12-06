@@ -1,0 +1,15 @@
+model,setting,n_test,acc,macro_f1,embed_sec,peak_rss_gb
+TF-IDF+LogReg,raw | full,4024,0.654,0.649,,0.59
+TF-IDF+LogReg,normalized | full,4024,0.654,0.649,,0.59
+TF-IDF+LogReg,raw | subset,1200,0.588,0.584,,0.59
+TF-IDF+LogReg,normalized | subset,1200,0.585,0.581,,0.59
+MiniLM-L12 frozen + LogReg,raw | full,4024,0.562,0.557,440,1.59
+MiniLM-L12 frozen + MLP head,raw | full,4024,0.587,0.577,440,1.59
+MiniLM-L12 frozen + LogReg,raw | subset,1200,0.522,0.513,440,1.59
+MiniLM-L12 frozen + MLP head,raw | subset,1200,0.538,0.521,440,1.59
+MiniLM-L12 frozen + LogReg,normalized | full,4024,0.546,0.541,392,1.59
+MiniLM-L12 frozen + MLP head,normalized | full,4024,0.561,0.551,392,1.59
+MiniLM-L12 frozen + LogReg,normalized | subset,1200,0.522,0.516,392,1.59
+MiniLM-L12 frozen + MLP head,normalized | subset,1200,0.525,0.517,392,1.59
+Qwen2.5-0.5B frozen + LogReg,raw | subset,1200,0.549,0.544,2114,4.49
+Qwen2.5-0.5B frozen + MLP head,raw | subset,1200,0.562,0.549,2114,4.49
